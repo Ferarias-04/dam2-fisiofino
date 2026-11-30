@@ -4,7 +4,7 @@ Aplicació Java (Maven, patró MVC) que llegeix l'historial de salut dels pacien
 
 ## Vídeo demostratiu
 
-▶️ **[Enllaç al vídeo](POSA_AQUI_L_ENLLAÇ)**
+▶️ **[Enllaç al vídeo](https://youtu.be/XmJgm3sdb4A)**
 
 ## Funcionalitats
 
